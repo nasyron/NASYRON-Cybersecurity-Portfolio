@@ -1,4 +1,4 @@
-# Case Study 01: Username Enumeration via Different Responses
+# Case Study 01: Username Enumeration and Password Identification via Different Responses
 
 ## 1. Lab Information
 
