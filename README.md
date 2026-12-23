@@ -1,72 +1,123 @@
 # NASYRON-Cybersecurity-Portfolio
-Cybersecurity learning journey, practical labs, projects and technical documentation.
-# 👨‍💻 NASYRON | Cybersecurity Portfolio
+NASYRON | Cybersecurity Portfolio
 
-### Learning. Practicing. Securing.
+Nasir Ahmad Mir | Aspiring Cybersecurity Professional
 
-Welcome to my cybersecurity portfolio!
+«Learn. Practice. Document. Improve.»
 
-I'm **Nasir Ahmad Mir**, an aspiring cybersecurity professional interested in Ethical Hacking, Web Application Security, Penetration Testing and Security Operations.
+Welcome to my cybersecurity portfolio.
 
-I'm currently developing my technical skills through hands-on labs, independent learning and practical cybersecurity projects.
+I'm Nasir Ahmad Mir, also known as NASYRON. I'm building my knowledge and practical skills in cybersecurity, Linux, networking and web application security.
 
-## 🎯 Career Interests
+This repository documents my learning journey, technical notes, practical exercises and projects.
+
+🎯 Career Interests
 
 - Ethical Hacking
-- Web Application Security
 - Penetration Testing
-- SOC Analysis
-- Vulnerability Assessment
+- Vulnerability Assessment and Penetration Testing (VAPT)
+- Red Team
+- Web Application Security
+- Security Operations (SOC)
 
-## 🛠️ Technical Skills
+🛠️ Technical Skills
 
-| Area | Current Level |
-|---|---|
-| Linux / Kali Linux | Beginner |
-| Networking | Basic |
-| Burp Suite | Beginner |
-| HTTP / HTTPS | Learning |
-| Web Security | Learning |
-| Python | To be developed |
+Skill| Current Level
+Linux| Beginner
+Kali Linux| Beginner
+Networking| Basic Knowledge
+HTTP / HTTPS| Basic Understanding
+Networking Ports (80, 443, 8080)| Studied
+Burp Suite| Practical Learning Completed
+Web Application Security| Learning
+Python| Not yet developed
 
-## 🧪 Practical Learning
+📂 Projects and Learning Documentation
 
-- Completed 5 authentication labs on PortSwigger Web Security Academy.
-- Practicing Linux and command-line fundamentals.
-- Studying networking protocols and services.
-- Exploring web application security concepts.
+01. Linux Fundamentals
 
-## 📂 Portfolio Projects
+Status: Learning and documentation
 
-Projects and documentation will be added as I complete them.
+- Linux navigation and file management.
+- File permissions and ownership.
+- User management.
+- Command-line operations.
 
-- Linux Fundamentals
-- Networking Fundamentals
-- Web Security Labs
-- Vulnerability Assessment Reports
-- SOC Investigation Projects
+Folder: "01-Linux-Fundamentals/"
 
-## 🎓 Education & Training
+02. Burp Suite
 
-- Diploma in Medical Laboratory Technology (DMLT)
-- Cyfer Cybersecurity Certificate
-- Cybersecurity training through Physics Wallah (ongoing)
+Status: Learning completed; personal notes maintained
 
-## 🚀 Current Learning Goals
+- Studied Burp Suite Community Edition.
+- Documented the features and concepts in personal notes.
+- Learned to understand HTTP requests and responses.
+- Practised within authorised learning environments.
 
-1. Strengthen Linux and networking fundamentals.
-2. Develop practical web security skills.
-3. Learn OWASP Top 10.
-4. Build documented cybersecurity projects.
-5. Develop skills in penetration testing and SOC analysis.
+03. PortSwigger Web Security Academy
 
-## 🌐 Connect With Me
+Status: Five independently completed labs
+
+- Authentication-focused exercises.
+- Web application security concepts.
+- Practical learning in an authorised training environment.
+
+04. bWAPP Local Lab
+
+Status: Learning in progress
+
+- Set up a local bWAPP environment using Docker.
+- Explored web application security topics.
+- Studied HTTP request inspection using Burp Suite.
+
+05. Crunch
+
+Status: Basic tool exploration
+
+- Studied Crunch 3.6.
+- Explored its documentation and basic wordlist-generation concepts.
+- Documented a learning exercise.
+
+📚 Technical Documentation
+
+My repository also contains:
+
+- Linux Fundamentals notes.
+- Linux Command Handbook.
+- Practical learning screenshots.
+- Personal cybersecurity study notes.
+
+📜 Certificate
+
+Cybrary Orientation
+
+Certificate of Continuing Education Completion
+
+Completed: 20 November 2026
+Course duration: 1 hour
+
+🎓 Education
+
+Diploma in Medical Laboratory Technology (DMLT)
+
+Government Polytechnic College Srinagar
+Expected graduation: 2028
+
+💼 Additional Experience
+
+NASYRON — Freelance Video Editor & Graphic Designer
+
+- Approximately 3 years of experience.
+- Worked with approximately 20 clients.
+- Created video edits, thumbnails and social media graphics.
+
+🔗 Connect With Me
 
 - GitHub: https://github.com/nasyron
-- Personal Brand: NASYRON
+- LinkedIn: https://www.linkedin.com/in/nasyron-cybersecurity-digital-defence-68361a405/
 
 ---
 
-**Disclaimer:** All cybersecurity learning and testing activities are conducted in authorized labs and environments.
+NASYRON | Cybersecurity Learning Journey
 
-*This portfolio represents my ongoing learning journey. Skills and projects will be updated as I progress.*
+Consistent learning. Practical experience. Documented progress.
