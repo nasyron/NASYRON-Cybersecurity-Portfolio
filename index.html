@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090909">
-  <meta name="description" content="NASYRON — cybersecurity learning portfolio, practical labs, projects and technical writeups.">
+  <meta name="description" content="NASYRON — cybersecurity learning portfolio, practical labs, reconnaissance toolkit, projects and technical writeups.">
   <title>NASYRON | Cybersecurity Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -14,11 +14,11 @@
     <a class="wordmark" href="#home"><span>[</span> NASYRON <span>]</span></a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main navigation">
-      <a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#projects">PROJECTS</a>
-      <a href="#writeups">WRITEUPS</a><a href="#credentials">CREDENTIALS</a><a href="#contact">CONTACT</a>
+      <a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#toolkit">TOOLKIT</a>
+      <a href="#projects">PROJECTS</a><a href="#writeups">WRITEUPS</a><a href="#credentials">CREDENTIALS</a><a href="#contact">CONTACT</a>
     </nav>
   </header>
-f
+
   <main id="home">
     <section class="hero shell">
       <div class="hero-copy">
@@ -52,17 +52,55 @@ f
     </section>
 
     <section id="skills" class="section shell">
-      <p class="section-id">// 02 — TOOLKIT</p><h2>Skills & <span>technologies</span></h2>
+      <p class="section-id">// 02 — FOUNDATIONS</p><h2>Skills & <span>technologies</span></h2>
       <div class="cards">
-        <article class="card"><span class="card-no">01 / SYSTEMS</span><h3>Linux & Kali Linux</h3><p>Beginner foundations: navigation, file operations, permissions and command-line practice.</p><div class="tags"><span>LINUX</span><span>KALI LINUX</span></div></article>
+        <article class="card"><span class="card-no">01 / SYSTEMS</span><h3>Linux & Kali Linux</h3><p>Foundational practice with navigation, file operations, permissions and command-line workflows.</p><div class="tags"><span>LINUX</span><span>KALI LINUX</span></div></article>
         <article class="card"><span class="card-no">02 / WEB SECURITY</span><h3>Burp Suite & Web Security</h3><p>Learning HTTP requests and responses, authentication concepts and testing in authorised training labs.</p><div class="tags"><span>BURP SUITE</span><span>PORTSWIGGER</span></div></article>
         <article class="card"><span class="card-no">03 / NETWORK</span><h3>Networking fundamentals</h3><p>Basic networking knowledge and introductory understanding of common web protocols and ports.</p><div class="tags"><span>HTTP</span><span>HTTPS</span></div></article>
       </div>
-      <p class="small-note">Skill levels are intentionally described honestly and will be updated as practical experience grows.</p>
+      <p class="small-note">Skill levels are described conservatively and will be updated as practical experience and evidence grow.</p>
+    </section>
+
+    <section id="toolkit" class="section shell">
+      <p class="section-id">// 03 — RECON & ENUMERATION TOOLKIT</p>
+      <h2>Tools in <span>practice</span></h2>
+      <p class="muted contact-copy">A growing toolkit for learning asset discovery, content discovery and wordlist concepts. These tools are practised only in owned systems, intentionally vulnerable labs or environments where explicit permission has been granted.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="card-no">TOOL_01 / RECONNAISSANCE</span>
+          <h3>Amass</h3>
+          <p>Open-source attack-surface mapping and external asset discovery. Used to understand domain and subdomain relationships during authorised reconnaissance.</p>
+          <div class="tags"><span>OSINT</span><span>ASSET DISCOVERY</span></div>
+          <a class="text-link" href="https://github.com/owasp-amass/amass" target="_blank" rel="noreferrer">OFFICIAL PROJECT ↗</a>
+        </article>
+        <article class="card">
+          <span class="card-no">TOOL_02 / CONTENT DISCOVERY</span>
+          <h3>DIRB</h3>
+          <p>A web-content discovery tool that checks for publicly reachable paths using a wordlist. Useful for understanding how web directories and resources are organised in a permitted lab.</p>
+          <div class="tags"><span>WEB RECON</span><span>WORDLISTS</span></div>
+          <a class="text-link" href="https://dirb.sourceforge.net/" target="_blank" rel="noreferrer">PROJECT WEBSITE ↗</a>
+        </article>
+        <article class="card">
+          <span class="card-no">TOOL_03 / WEB FUZZING</span>
+          <h3>ffuf</h3>
+          <p>A fast web fuzzer for learning how input positions and response differences can reveal application behaviour during controlled testing.</p>
+          <div class="tags"><span>FUZZING</span><span>HTTP</span></div>
+          <a class="text-link" href="https://github.com/ffuf/ffuf" target="_blank" rel="noreferrer">OFFICIAL PROJECT ↗</a>
+        </article>
+        <article class="card">
+          <span class="card-no">TOOL_04 / WORDLIST CONCEPTS</span>
+          <h3>Crunch</h3>
+          <p>A wordlist-generation utility used to study how character sets, length ranges and pattern rules affect test data. Generated lists are for controlled, authorised lab exercises only.</p>
+          <div class="tags"><span>WORDLIST GENERATION</span><span>LAB DATA</span></div>
+          <a class="text-link" href="https://www.kali.org/tools/crunch/" target="_blank" rel="noreferrer">KALI TOOL DOCUMENTATION ↗</a>
+        </article>
+      </div>
+      <p class="small-note">This section records tools studied and practised; it does not claim expert-level mastery or imply testing of third-party systems.</p>
+      <a class="text-link" href="04-Toolbox/README.md">READ TOOLKIT NOTES ↗</a>
     </section>
 
     <section id="projects" class="section shell">
-      <p class="section-id">// 03 — FIELD NOTES</p><h2>Projects & <span>practical learning</span></h2>
+      <p class="section-id">// 04 — FIELD NOTES</p><h2>Projects & <span>practical learning</span></h2>
       <div class="cards">
         <article class="card"><span class="card-no">PROJECT_01</span><h3>Linux Command Handbook</h3><p>Personal documentation of foundational Linux commands and terminal practice.</p><a class="text-link" href="https://github.com/nasyron/NASYRON-Cybersecurity-Portfolio/tree/main/01-Linux-Fundamentals" target="_blank" rel="noreferrer">VIEW REPOSITORY ↗</a></article>
         <article class="card"><span class="card-no">PROJECT_02</span><h3>PortSwigger Lab Notes</h3><p>Notes on web-security concepts and independently completed exercises in a legal training environment.</p><a class="text-link" href="https://portswigger.net/web-security" target="_blank" rel="noreferrer">TRAINING PLATFORM ↗</a></article>
@@ -71,46 +109,38 @@ f
     </section>
 
     <section id="writeups" class="section shell">
-      <p class="section-id">// 04 — KNOWLEDGE BASE</p><h2>Writeups & <span>research notes</span></h2>
+      <p class="section-id">// 05 — KNOWLEDGE BASE</p><h2>Writeups & <span>research notes</span></h2>
       <div class="terminal compact"><p><span class="green">nasyron@lab:~$</span> ls ./writeups</p><p class="muted">Writeups are being organised. New entries will be linked here as they are completed and reviewed.</p></div>
-      <p class="small-note">Planned format: Challenge · Category · Recon · Approach · Solution · Lessons learned. Only authorised lab work and publishable material will be included.</p>
+      <p class="small-note">Planned format: Objective · Scope · Concepts · Lab approach · Observations · Lessons learned. Only authorised lab work and publishable material will be included.</p>
       <a class="text-link" href="https://github.com/nasyron/NASYRON-Cybersecurity-Portfolio" target="_blank" rel="noreferrer">BROWSE GITHUB DOCUMENTATION ↗</a>
     </section>
 
     <section id="credentials" class="section shell">
-    
-<section id="credentials" class="section shell">
-  <p class="section-id">// 05 — CREDENTIALS</p>
-  <h2>Certificates & <span>education</span></h2>
-
-  <div class="cards two">
-    <article class="card">
-      <span class="card-no">CERTIFICATE_01</span>
-      <h3>2-Week AI Bootcamp</h3>
-      <p>Organised by Ankur Warikoo and ChatGPT. Completed 1–15 December 2026.</p>
-      <p>Certificate ID: WB26-05917</p>
-      <a class="text-link" href="assets/certificate.jpg" target="_blank" rel="noreferrer">
-        VIEW CERTIFICATE ↗
-      </a>
-    </article>
-
-    <article class="card">
-      <span class="card-no">CERTIFICATE_02</span>
-      <h3>Cybrary Orientation</h3>
-      <p>Certificate of Continuing Education Completion · 20 November 2026.</p>
-    </article>
-
-    <article class="card">
-      <span class="card-no">EDUCATION_01</span>
-      <h3>Diploma in Medical Laboratory Technology</h3>
-      <p>Government Polytechnic College Srinagar. Expected graduation: 2028.</p>
-    </article>
-  </div>
-</section>
-  
+      <p class="section-id">// 06 — CREDENTIALS</p>
+      <h2>Certificates & <span>education</span></h2>
+      <div class="cards two">
+        <article class="card">
+          <span class="card-no">CERTIFICATE_01</span>
+          <h3>2-Week AI Bootcamp</h3>
+          <p>Organised by Ankur Warikoo and ChatGPT. Completed 1–15 December 2026.</p>
+          <p>Certificate ID: WB26-05917</p>
+          <a class="text-link" href="assets/certificate.jpg" target="_blank" rel="noreferrer">VIEW CERTIFICATE ↗</a>
+        </article>
+        <article class="card">
+          <span class="card-no">CERTIFICATE_02</span>
+          <h3>Cybrary Orientation</h3>
+          <p>Certificate of Continuing Education Completion · 20 November 2026.</p>
+        </article>
+        <article class="card">
+          <span class="card-no">EDUCATION_01</span>
+          <h3>Diploma in Medical Laboratory Technology</h3>
+          <p>Government Polytechnic College Srinagar. Expected graduation: 2028.</p>
+        </article>
+      </div>
+    </section>
 
     <section id="contact" class="section shell">
-      <p class="section-id">// 06 — ESTABLISH CONNECTION</p><h2>Let's <span>connect</span></h2>
+      <p class="section-id">// 07 — ESTABLISH CONNECTION</p><h2>Let's <span>connect</span></h2>
       <p class="muted contact-copy">Open to learning opportunities, constructive feedback and collaboration in cybersecurity education.</p>
       <div class="hero-actions">
         <a class="button primary" href="https://github.com/nasyron" target="_blank" rel="noreferrer">GITHUB ↗</a>
