@@ -30,3 +30,6 @@ Open `index.html` in a browser.
 
 ## Documentation standard
 Only describe work that has actually been studied or practised. Distinguish learning and lab practice from independent proficiency. Use these tools only on owned systems, intentionally vulnerable training environments or systems for which explicit authorisation has been granted. Do not publish private targets, credentials, personal data or sensitive findings.
+
+## Latest technical writeup
+- [DVWA SQL Injection — Source-Code Review](writeups/dvwa-sql-injection-source-review.md) — documents the isolated lab setup, normal input/response observation, source-code review and prepared-statement remediation. It does not claim a successful exploit.
