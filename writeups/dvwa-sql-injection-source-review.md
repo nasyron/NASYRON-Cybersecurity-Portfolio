@@ -95,9 +95,33 @@ Also validate input according to the expected data type, use a database account 
 - A normal record lookup is not proof that an injection vulnerability has been exploited.
 - Findings should distinguish observed behaviour from conclusions that have not been tested.
 
+## Evidence gallery
+
+The following screenshots document the work completed in the isolated VMware lab. They show the lab environment, connectivity checks, Nmap service/version detection, DVWA access, the normal input response, and the SQL Injection source viewer.
+
+![DVWA lab evidence 1](../evidence/DVWA-SQL-Injection/image-1798718381063.jpg)
+
+![DVWA lab evidence 2](../evidence/DVWA-SQL-Injection/image-1798718438139.jpg)
+
+![DVWA lab evidence 3](../evidence/DVWA-SQL-Injection/image-1798718449413.jpg)
+
+![DVWA lab evidence 4](../evidence/DVWA-SQL-Injection/image-1798718497358.jpg)
+
+![DVWA lab evidence 5](../evidence/DVWA-SQL-Injection/image-1798718546322.jpg)
+
+![DVWA lab evidence 6](../evidence/DVWA-SQL-Injection/image-1798718585411.jpg)
+
+![DVWA lab evidence 7](../evidence/DVWA-SQL-Injection/image-1798718635967.jpg)
+
+![DVWA lab evidence 8](../evidence/DVWA-SQL-Injection/image-1798718759325.jpg)
+
+![DVWA lab evidence 9](../evidence/DVWA-SQL-Injection/image-1798718803984.jpg)
+
+![DVWA lab evidence 10](../evidence/DVWA-SQL-Injection/image-1798718915251.jpg)
+
 ## Evidence and limitations
 
-The lab screenshots were reviewed during this learning session. They have not been added as image files to this repository in this update. The observations above are limited to the screenshots and actions completed in the lab; no data extraction, authentication bypass, or exploitation is claimed.
+Ten lab screenshots are stored in the repository and displayed above. The observations are limited to the screenshots and actions completed in the lab; no data extraction, authentication bypass, or successful SQL injection exploitation is claimed.
 
 ## Status
 
