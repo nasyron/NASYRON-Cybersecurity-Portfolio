@@ -1,8 +1,8 @@
 # DVWA SQL Injection Lab Evidence
 
-This folder is reserved for screenshots from the authorised local DVWA and Metasploitable 2 practice environment.
+**Status:** 10 screenshots uploaded and verified in this repository.
 
-## Evidence planned
+These screenshots document the authorised local DVWA and Metasploitable 2 practice environment:
 
 - DVWA login and home page
 - DVWA SQL Injection page and normal input response
@@ -14,6 +14,6 @@ This folder is reserved for screenshots from the authorised local DVWA and Metas
 
 ## Scope and reporting note
 
-The screenshots document lab setup, network connectivity, service enumeration, and source-code review. They do not, by themselves, demonstrate a successful SQL injection exploit or data extraction. Any future screenshots added here should be labelled accurately and should not expose credentials or unrelated personal information.
+The screenshots document lab setup, network connectivity, service enumeration, and source-code review. They do not, by themselves, demonstrate a successful SQL injection exploit or data extraction. Any findings in the writeup distinguish observed results from conclusions not tested.
 
-*Screenshots are pending upload.*
+See the [technical writeup](../../writeups/dvwa-sql-injection-source-review.md) and [live portfolio](https://nasyron.github.io/NASYRON-Cybersecurity-Portfolio/).
