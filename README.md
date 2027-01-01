@@ -33,3 +33,4 @@ Only describe work that has actually been studied or practised. Distinguish lear
 
 ## Latest technical writeup
 - [DVWA SQL Injection — Source-Code Review](writeups/dvwa-sql-injection-source-review.md) — documents the isolated lab setup, normal input/response observation, source-code review and prepared-statement remediation. It does not claim a successful exploit.
+- [Metasploitable 2 — Reconnaissance & Enumeration](writeups/metasploitable2-recon-enumeration.md) — records Nmap, WhatWeb, Nikto and Enum4linux observations from an isolated VMware lab, with limitations clearly stated.
