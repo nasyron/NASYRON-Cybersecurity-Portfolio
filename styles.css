@@ -28,3 +28,6 @@
 .cheat-card .in-progress{display:inline-block;font-size:8px}
 @media(max-width:900px){.cheat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:420px){.cheat-grid{gap:9px}.cheat-card{padding:8px}.cheat-card h3{font-size:14px}.cheat-card p{font-size:12px}.cheat-art b{font-size:18px}}
+
+/* NASYRON installation poster previews */
+.poster-preview{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border:1px solid #a52c2c;background:#080909}
