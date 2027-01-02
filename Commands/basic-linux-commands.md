@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="../assets/profile.webp" alt="NASYRON logo" width="140" />
+  <h2>NASYRON · CYBERSECURITY CHEAT SHEET</h2>
+</div>
+
 
 # Basic Linux Commands – Kali Linux
 
